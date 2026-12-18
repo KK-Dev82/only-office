@@ -25,10 +25,11 @@ services:
       # ดู only-office/example และ helpcenter.onlyoffice.com/docs-developer-activation
       - ../license/license.lic:/var/www/onlyoffice/Data/license.lic:ro
 
-      # --- Custom Fonts (TH Sarabun New, TH SarabunPSK, TH SarabunIT๙) ---
+      # --- Custom Fonts (TH Sarabun New, TH SarabunPSK, TH SarabunIT๙, TH Sarabunkill, TH SarabunBkill) ---
       - ../THSarabunNew-13:/usr/share/fonts/truetype/th-sarabun:ro
       - ../THSarabunPSK:/usr/share/fonts/truetype/th-sarabun-psk:ro
       - ../THSarabunIT๙:/usr/share/fonts/truetype/th-sarabun-it9:ro
+      - ../THSarabunK:/usr/share/fonts/truetype/th-sarabun-kill:ro
 
       # --- Plugin sources (we will copy into sdkjs-plugins on start) ---
       - ../onlyoffice-plugins:/opt/kk-plugins-src:ro
